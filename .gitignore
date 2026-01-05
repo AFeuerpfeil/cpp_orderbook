@@ -15,3 +15,4 @@ data/*
 Manifest.toml
 benchmark/*.json
 dev/
+Testing/
